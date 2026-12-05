@@ -87,7 +87,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M460B/M460B.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460B-Input-Module/PINOUTS/M460B.rto144.json",
   "Modules/INPUT-PRE-AMPS/M460B/MANUALS/1976 - M460B - Input Module (2).pdf",
   "Modules/INPUT-PRE-AMPS/M460B/MANUALS/1976 - M460B - Input Module.pdf",
   "Modules/INPUT-PRE-AMPS/M460B/MECHANICAL/1977 - M460B - 460-04-007 - LUL CONNECTOR REAR VEW.jpg",
@@ -400,6 +400,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M460B/M460B.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460B-Input-Module/PINOUTS/M460B.rto144.json"
  }
 }
