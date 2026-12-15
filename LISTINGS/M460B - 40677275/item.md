@@ -23,5 +23,5 @@ Continental US only.
 
 I will ship with insurance.&nbsp;
 
-![M460B - Input Module - 40677275 - 01.jpg](<M460B - Input Module - 40677275 - 01.jpg>)
-![M460B - Input Module - 40677275 - 02.jpg](<M460B - Input Module - 40677275 - 02.jpg>)
+![M460B - Input Module - 40677275 - 01.jpg](<40677275 - 01.jpg>)
+![M460B - Input Module - 40677275 - 02.jpg](<40677275 - 02.jpg>)

@@ -22,12 +22,12 @@ This should be fairly simple project for the technically minded buyer. The docum
 
 As with all vintage equipment and parts, sold as-is, where-is, as pictured and as described. You will receive the exact item shown. No returns unless it arrives other than as described and pictured. Shipping in the continental United States only. Other regions please contact prior to purchase for updated shipping fees.
 
-![M460B - Input Module - 16882940 - 01.jpg](<M460B - Input Module - 16882940 - 01.jpg>)
-![M460B - Input Module - 16882940 - 02.jpg](<M460B - Input Module - 16882940 - 02.jpg>)
-![M460B - Input Module - 16882940 - 03.jpg](<M460B - Input Module - 16882940 - 03.jpg>)
-![M460B - Input Module - 16882940 - 04.jpg](<M460B - Input Module - 16882940 - 04.jpg>)
-![M460B - Input Module - 16882940 - 05.jpg](<M460B - Input Module - 16882940 - 05.jpg>)
-![M460B - Input Module - 16882940 - 06.jpg](<M460B - Input Module - 16882940 - 06.jpg>)
-![M460B - Input Module - 16882940 - 07.jpg](<M460B - Input Module - 16882940 - 07.jpg>)
-![M460B - Input Module - 16882940 - 08.jpg](<M460B - Input Module - 16882940 - 08.jpg>)
-![M460B - Input Module - 16882940 - 09.jpg](<M460B - Input Module - 16882940 - 09.jpg>)
+![M460B - Input Module - 16882940 - 01.jpg](<16882940 - 01.jpg>)
+![M460B - Input Module - 16882940 - 02.jpg](<16882940 - 02.jpg>)
+![M460B - Input Module - 16882940 - 03.jpg](<16882940 - 03.jpg>)
+![M460B - Input Module - 16882940 - 04.jpg](<16882940 - 04.jpg>)
+![M460B - Input Module - 16882940 - 05.jpg](<16882940 - 05.jpg>)
+![M460B - Input Module - 16882940 - 06.jpg](<16882940 - 06.jpg>)
+![M460B - Input Module - 16882940 - 07.jpg](<16882940 - 07.jpg>)
+![M460B - Input Module - 16882940 - 08.jpg](<16882940 - 08.jpg>)
+![M460B - Input Module - 16882940 - 09.jpg](<16882940 - 09.jpg>)
