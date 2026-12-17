@@ -18,6 +18,8 @@ Ward-Beck Systems M460B, 1974|7. Wiki page: [M460B on WBSps.ca](https://wardbeck
 
 **For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [12 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1976 - M460B - P002 - 1-1.jpg](MANUALS/1976%20-%20M460B%20-%20P002%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
